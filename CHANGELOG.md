@@ -6,6 +6,7 @@ Généré depuis le jeu (`CHANGELOG` dans public/index.html, anciennes versions 
 
 - Nouvelles illustrations : Jocko, Bozzo, Garma, Raoh, Raoh (casque de Ken-Oh), Raoh (armure noire), Raoh (dernier combat), Asura, Kell, Borge, Kenshin Kasumi, Shikaba, Fox, Jako, Spike, Lin, Han, Kuroyasha, Dogma, Galf, Odin, Seeker, Rojo, Satora, Ken-Oh, Patra, Ogai, Liu Zongwu, Kaiser, Kaioh (sans masque), Kaioh (torse nu) et Amiba (dernier combat).
 - Gyūki et Habu deviennent deux combattants séparés, chacun avec ses cartes et son illustration. Habu se bat au Yaen Gasatsu Ken (le kung-fu du singe) avec son bâton Ru Yi Bang. Ensemble, ils ont le lien « Le bar de Habu » : chacun fait +1 tant que l'autre est debout.
+- Nouveau logo du jeu.
 - Kiba Daioh (corps d'acier) : le halo gris autour de son illustration a disparu.
 
 ## v0.99.135 — 2026-11-27
