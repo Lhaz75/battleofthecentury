@@ -2,6 +2,10 @@
 
 Généré depuis le jeu (`CHANGELOG` dans public/index.html, anciennes versions dans public/changelog-old.json). Visible en jeu via le bouton de version.
 
+## v0.99.137 — 2026-11-29
+
+- Nouvelle illustration : Garo.
+
 ## v0.99.136 — 2026-11-28
 
 - Nouvelles illustrations : Jocko, Bozzo, Garma, Raoh, Raoh (casque de Ken-Oh), Raoh (armure noire), Raoh (dernier combat), Asura, Kell, Borge, Kenshin Kasumi, Shikaba, Fox, Jako, Spike, Lin, Han, Kuroyasha, Dogma, Galf, Odin, Seeker, Rojo, Satora, Ken-Oh, Patra, Ogai, Liu Zongwu, Kaiser, Kaioh (sans masque), Kaioh (torse nu), Jūkei (jeune) et Amiba (dernier combat).

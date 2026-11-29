@@ -1,7 +1,7 @@
 {
   "name": "doomstar-server",
-  "version": "0.99.136",
-  "build": "20261128171958",
+  "version": "0.99.137",
+  "build": "20261129122100",
   "private": true,
   "description": "Serveur Battle of the Century : jeu, parties en ligne, comptes et Hall of Fame",
   "main": "server.js",
