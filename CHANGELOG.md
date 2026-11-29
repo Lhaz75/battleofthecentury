@@ -5,7 +5,7 @@ Généré depuis le jeu (`CHANGELOG` dans public/index.html, anciennes versions 
 ## v0.99.137 — 2026-11-29
 
 - Nouvelles illustrations : Garo et Joran.
-- Le chasseur de cobayes Mohak change de nom et devient Joran.
+- Les chasseurs de cobayes changent de nom : Mohak devient Joran et Kasko devient Ulrik.
 
 ## v0.99.136 — 2026-11-28
 
