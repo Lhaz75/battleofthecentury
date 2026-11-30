@@ -2,6 +2,10 @@
 
 Généré depuis le jeu (`CHANGELOG` dans public/index.html, anciennes versions dans public/changelog-old.json). Visible en jeu via le bouton de version.
 
+## v0.99.138 — 2026-11-30
+
+- Nouvelle illustration : Dagar.
+
 ## v0.99.137 — 2026-11-29
 
 - Nouvelles illustrations : Garo, Joran, Bakuto, Ryu et Ryūken.
