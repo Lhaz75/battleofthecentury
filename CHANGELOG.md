@@ -4,7 +4,7 @@ Généré depuis le jeu (`CHANGELOG` dans public/index.html, anciennes versions 
 
 ## v0.99.138 — 2026-11-30
 
-- Nouvelles illustrations : Dagar, Goum et Shu.
+- Nouvelles illustrations : Dagar, Goum, Shu et Shu (jeune).
 
 ## v0.99.137 — 2026-11-29
 
