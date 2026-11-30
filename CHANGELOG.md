@@ -4,7 +4,7 @@ Généré depuis le jeu (`CHANGELOG` dans public/index.html, anciennes versions 
 
 ## v0.99.138 — 2026-11-30
 
-- Nouvelles illustrations : Dagar, Goum, Shu et Shu (jeune). La variante de Shu jeune est retirée, il n'en reste qu'une.
+- Nouvelles illustrations : Dagar, Goum, Shu, Shu (jeune) et Hyō (démon). La variante de Shu jeune est retirée, il n'en reste qu'une.
 
 ## v0.99.137 — 2026-11-29
 
