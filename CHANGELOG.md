@@ -7,7 +7,7 @@ Généré depuis le jeu (`CHANGELOG` dans public/index.html, anciennes versions 
 - Arc 6 : contre Kenshiro, Han passe en 2e mode à mi-vie (nouvelle illustration).
 - Kenshiro porte ses lunettes noires dans les arcs 5 et 6 (Hokuto no Ken 2), nouvelle illustration.
 - Kenshiro a une 2e forme torse nu : dans les grands combats de l'histoire (Shin, Ken-Oh, Souther, Raoh, Han, Hyō, Kaioh), il arrache sa veste quand il passe sous la moitié de ses PV.
-- Nouvelles illustrations : Kenshiro, Ryuga, Ryuga (loup assoiffé de sang), Dagar, Goum, Shu, Shu (jeune), Hyō, Hyō (démon) et Hyō (torse nu). La variante de Shu jeune est retirée, il n'en reste qu'une.
+- Nouvelles illustrations : Kenshiro, Toki, Ryuga, Ryuga (loup assoiffé de sang), Dagar, Goum, Shu, Shu (jeune), Hyō, Hyō (démon) et Hyō (torse nu). La variante de Shu jeune est retirée, il n'en reste qu'une.
 
 ## v0.99.137 — 2026-11-29
 
