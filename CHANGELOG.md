@@ -4,7 +4,7 @@ Généré depuis le jeu (`CHANGELOG` dans public/index.html, anciennes versions 
 
 ## v0.99.139 — 2026-12-01
 
-- Nouvelles illustrations : Toki, Toki (Sekkatsu-kō, contre Raoh), Beji, Giji, Baran et Bull.
+- Nouvelles illustrations : Toki, Toki (Sekkatsu-kō, contre Raoh), Beji, Giji, Baran, Bull et Glen.
 
 ## v0.99.138 — 2026-11-30
 
