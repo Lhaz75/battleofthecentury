@@ -5,7 +5,7 @@ Généré depuis le jeu (`CHANGELOG` dans public/index.html, anciennes versions 
 ## v0.99.140 — 2026-12-02
 
 - Nouvelles illustrations : Rei et Rei (cheveux blancs).
-- Accueil sur grand écran : la colonne de droite s'aligne sur le menu (titre en haut, roue du destin en bas).
+- Accueil sur grand écran : la colonne de droite s'aligne sur le menu. La roue du destin devient une icône dans la barre du haut (elle tourne et a une pastille rouge quand un tour est dispo).
 - Histoire, arc 2 chapitre 10 (Les chasseurs de cobayes) : la pastille et l'illustration montrent maintenant Goum. Rei n'est plus dans ce chapitre ni dans le combat contre Amiba : Kenshiro y va seul, avec plus de PV pour compenser.
 - Histoire, arc 2 chapitre 17 (La vieille du désert) : la mémé n'est plus seule, Ziggy, Slash et Jinx attaquent d'abord.
 - Fin d'un chapitre : boutons alignés sur une ligne, et « Chapitre suivant » apparaît aussi la première fois qu'on gagne un chapitre.
