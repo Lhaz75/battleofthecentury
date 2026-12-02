@@ -923,6 +923,14 @@ function makeAccounts({ store, getDuel, hasDuel, version, build, ready, hooks = 
       const u = await auth(req); if (!isAdmin(u)) return [403, { error: "admin" }];
       // relit les cadrages en base avant de modifier : pendant un redéploiement, l'ancien et le nouveau serveur tournent ensemble et l'un écraserait le travail de l'autre (12 nov.)
       try { const v = await store.getSetting("frames"); if (v && v.p && v.b) frames = v; } catch (e) {}
+      if (body.kind === "s") {   // pastille d'un chapitre du mode histoire (id du chapitre → id du perso), 2 déc.
+        const id = String(body.id || ""); if (!/^[a-z]{2,6}[0-9]?-[0-9]{1,3}$/.test(id)) return [400, { error: "bad" }];
+        frames.s = frames.s || {};
+        if (body.reset) delete frames.s[id];
+        else { const f = String(body.f || ""); if (!/^[a-z0-9]{2,12}$/.test(f)) return [400, { error: "bad" }]; frames.s[id] = f; }
+        await store.setSetting("frames", frames); console.log(`Pastille du chapitre ${id} modifiée par ${u.name}`);
+        return [200, { frames }];
+      }
       const id = String(body.id || ""), kind = body.kind === "b" ? "b" : body.kind === "u" ? "u" : body.kind === "a" ? "a" : body.kind === "h" ? "h" : body.kind === "c" ? "c" : "p"; frames.u = frames.u || {}; frames.a = frames.a || {}; frames.h = frames.h || {}; frames.c = frames.c || {}; if (!/^[a-z0-9]{2,12}$/.test(id)) return [400, { error: "bad" }];
       if (body.reset) { delete frames[kind][id]; if (kind === "b") await store.setSetting("bust:" + id, null); await store.setSetting("frames", frames); return [200, { frames }]; }
       const c = body.crop || {}, n = v => Math.round(Number(v) || 0), crop = { x: n(c.x), y: n(c.y), w: Math.max(40, Math.min(1200, n(c.w))) };
