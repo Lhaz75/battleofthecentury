@@ -2,6 +2,10 @@
 
 Généré depuis le jeu (`CHANGELOG` dans public/index.html, anciennes versions dans public/changelog-old.json). Visible en jeu via le bouton de version.
 
+## v0.99.141 — 2026-12-03
+
+- Histoire, arc 3 : nouveau chapitre 3, « L'étoile de la bonté » (anime, ép. 60). Kenshiro et Shu font équipe contre Belga, Goldo et Vargas.
+
 ## v0.99.140 — 2026-12-02
 
 - Nouvelles illustrations : Rei et Rei (cheveux blancs).
