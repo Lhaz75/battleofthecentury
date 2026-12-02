@@ -6,8 +6,8 @@ Généré depuis le jeu (`CHANGELOG` dans public/index.html, anciennes versions 
 
 - Nouvelles illustrations : Rei et Rei (cheveux blancs).
 - Accueil sur grand écran : la colonne de droite s'aligne sur le menu (titre en haut, roue du destin en bas).
-- Histoire, arc 2 chapitre 10 : la pastille montre maintenant Goum.
-- Admin : bouton ✎ sur chaque chapitre de l'histoire pour choisir sa pastille (enregistrée sur le serveur).
+- Histoire, arc 2 chapitre 10 (Les chasseurs de cobayes) : la pastille et l'illustration montrent maintenant Goum.
+- Admin : bouton ✎ sur chaque chapitre de l'histoire pour choisir sa pastille et son illustration (enregistrées sur le serveur).
 
 ## v0.99.139 — 2026-12-01
 
