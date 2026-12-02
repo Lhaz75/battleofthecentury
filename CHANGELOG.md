@@ -5,6 +5,7 @@ Généré depuis le jeu (`CHANGELOG` dans public/index.html, anciennes versions 
 ## v0.99.140 — 2026-12-02
 
 - Nouvelles illustrations : Rei et Rei (cheveux blancs).
+- Accueil sur grand écran : la colonne de droite s'aligne sur le menu (titre en haut, roue du destin en bas).
 
 ## v0.99.139 — 2026-12-01
 
