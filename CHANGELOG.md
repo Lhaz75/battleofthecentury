@@ -8,6 +8,7 @@ Généré depuis le jeu (`CHANGELOG` dans public/index.html, anciennes versions 
 - Accueil sur grand écran : la colonne de droite s'aligne sur le menu. La roue du destin devient une icône dans la barre du haut (elle tourne et a une pastille rouge quand un tour est dispo).
 - Histoire, arc 2 chapitre 10 (Les chasseurs de cobayes) : la pastille et l'illustration montrent maintenant Goum. Rei n'est plus dans ce chapitre ni dans le combat contre Amiba : Kenshiro y va seul, avec plus de PV pour compenser.
 - Histoire, arc 2 chapitre 17 (La vieille du désert) : la mémé n'est plus seule, Ziggy, Slash et Jinx attaquent d'abord.
+- Histoire, arc 3 chapitre 1 : Kenshiro n'affronte plus Raoh (c'était le même combat qu'à la fin de l'arc 2), mais les soldats de Souther Dorman, Rugo et Pyros.
 - Fin d'un chapitre : boutons alignés sur une ligne, et « Chapitre suivant » apparaît aussi la première fois qu'on gagne un chapitre.
 - Histoire : Bat et Lin ne t'accompagnent plus dans les combats (plus de soin de Lin ni de vol de carte de Bat).
 - Histoire, chapitres où on change de perso en cours de route (Ken-Oh, Yuda…) : la fiche montre maintenant qui tu joues contre qui à chaque vague.
