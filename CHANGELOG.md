@@ -9,6 +9,7 @@ Généré depuis le jeu (`CHANGELOG` dans public/index.html, anciennes versions 
 - Histoire, arc 2 chapitre 10 (Les chasseurs de cobayes) : la pastille et l'illustration montrent maintenant Goum. Rei n'est plus dans ce chapitre ni dans le combat contre Amiba : Kenshiro y va seul, avec plus de PV pour compenser.
 - Histoire, arc 2 chapitre 17 (La vieille du désert) : la mémé n'est plus seule, Ziggy, Slash et Jinx attaquent d'abord.
 - Fin d'un chapitre : boutons alignés sur une ligne.
+- Histoire : Bat et Lin ne t'accompagnent plus dans les combats (plus de soin de Lin ni de vol de carte de Bat).
 - Histoire, chapitres où on change de perso en cours de route (Ken-Oh, Yuda…) : la fiche montre maintenant qui tu joues contre qui à chaque vague.
 - Histoire, L'effondrement de Cassandra : Toki, Vipero et Borgu ne sont plus dans le combat. Kenshiro se bat seul contre Bakuto, puis Bulg et Tariq (plus de PV, l'objectif « aucun relais » devient « garder plus de 35 % de tes PV »).
 - Mode histoire : à l'ouverture, il affiche l'arc du prochain chapitre à jouer, et plus l'onglet « Souvenirs ».
