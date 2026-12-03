@@ -4,6 +4,7 @@ Généré depuis le jeu (`CHANGELOG` dans public/index.html, anciennes versions 
 
 ## v0.99.141 — 2026-12-03
 
+- Nouveaux soldats de Souther : Draxo et Hulgar. Dans « Shu contre Souther », Shu les affronte d'abord, puis tu joues Souther contre Shu.
 - Nouvelle illustration : Ryūken.
 - Histoire, arc 3 : nouveau chapitre 3, « L'étoile de la bonté » (anime, ép. 60). Kenshiro et Shu font équipe contre Belga, Goldo et Vargas.
 - Histoire, arc 3, chapitre Galzus : Kenshiro affronte Zork puis Galzus, avec l'histoire de Jay et Ami comme dans l'anime (ép. 61).
