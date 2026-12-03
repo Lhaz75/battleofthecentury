@@ -4,7 +4,7 @@ Généré depuis le jeu (`CHANGELOG` dans public/index.html, anciennes versions 
 
 ## v0.99.141 — 2026-12-03
 
-- Nouveaux soldats de Souther : Gordak, Morvak, Kragor et Zorvan, dans « La pyramide ».
+- Nouveaux soldats de Souther : Gordak, Morvak, Kragor et Zorvan, dans « Tous à la pyramide ».
 - Nouveaux soldats de Souther : Draxo, Hulgar et Varkos. Dans « Shu contre Souther », Shu les affronte d'abord, puis tu joues Souther contre Shu.
 - Nouvelle illustration : Ryūken.
 - Histoire, arc 3 : nouveau chapitre 3, « L'étoile de la bonté » (anime, ép. 60). Kenshiro et Shu font équipe contre Belga, Goldo et Vargas.
