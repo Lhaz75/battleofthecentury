@@ -7,6 +7,7 @@ Généré depuis le jeu (`CHANGELOG` dans public/index.html, anciennes versions 
 - Histoire, arc 3 : nouveau chapitre 3, « L'étoile de la bonté » (anime, ép. 60). Kenshiro et Shu font équipe contre Belga, Goldo et Vargas.
 - Histoire, arc 3, chapitre Galzus : Kenshiro affronte Zork puis Galzus, avec l'histoire de Jay et Ami comme dans l'anime (ép. 61).
 - Souvenirs : nouveau combat, Kenshiro enfant contre le jeune Shu, le dixième maître de Nanto (débloqué par « L'étoile de la bonté »). Tu ne peux pas gagner : tiens 6 tours.
+- Histoire, arc 3 : le chapitre « Le sacrifice de Shiba » est retiré (pas assez de matière pour un combat).
 
 ## v0.99.140 — 2026-12-02
 
