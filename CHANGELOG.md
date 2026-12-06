@@ -4,7 +4,7 @@ Généré depuis le jeu (`CHANGELOG` dans public/index.html, anciennes versions 
 
 ## v0.99.142 — 2026-12-06
 
-- Nouveaux soldats de Souther : Brakan et Tarvek. « Tous à la pyramide » a une 3e vague : tu joues Ken-Oh contre eux.
+- Nouveaux soldats de Souther : Brakan, Tarvek et Ulvar. « Tous à la pyramide » a une 3e vague : tu joues Ken-Oh contre eux.
 
 ## v0.99.141 — 2026-12-03
 
