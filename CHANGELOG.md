@@ -2,6 +2,10 @@
 
 Généré depuis le jeu (`CHANGELOG` dans public/index.html, anciennes versions dans public/changelog-old.json). Visible en jeu via le bouton de version.
 
+## v0.99.142 — 2026-12-06
+
+- Nouveau soldat de Souther : Brakan. « Tous à la pyramide » a une 3e vague : tu joues Ken-Oh contre Brakan.
+
 ## v0.99.141 — 2026-12-03
 
 - Nouveaux soldats de Souther : Gordak, Morvak, Kragor, Zorvan et Raskol, dans « Tous à la pyramide ».
