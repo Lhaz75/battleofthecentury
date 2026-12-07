@@ -2,6 +2,10 @@
 
 Généré depuis le jeu (`CHANGELOG` dans public/index.html, anciennes versions dans public/changelog-old.json). Visible en jeu via le bouton de version.
 
+## v0.99.143 — 2026-12-07
+
+- Nouvelle illustration : Souther.
+
 ## v0.99.142 — 2026-12-06
 
 - Nouveaux soldats de Souther : Brakan, Tarvek, Ulvar et Sarkan. « Tous à la pyramide » a une 3e vague : tu joues Ken-Oh contre eux.
