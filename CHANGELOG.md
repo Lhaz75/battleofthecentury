@@ -4,7 +4,7 @@ Généré depuis le jeu (`CHANGELOG` dans public/index.html, anciennes versions 
 
 ## v0.99.143 — 2026-12-07
 
-- Nouvelles illustrations : Souther, Shin et Belga.
+- Nouvelles illustrations : Souther, Shin, Belga et Sōjin.
 
 ## v0.99.142 — 2026-12-06
 
