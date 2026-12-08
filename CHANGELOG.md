@@ -4,7 +4,7 @@ Généré depuis le jeu (`CHANGELOG` dans public/index.html, anciennes versions 
 
 ## v0.99.144 — 2026-12-08
 
-- Nouvelles illustrations : Bugal et Bukoh.
+- Nouvelles illustrations : Bugal, Bukoh et Biao Baifeng.
 
 ## v0.99.143 — 2026-12-07
 
