@@ -2,6 +2,10 @@
 
 Généré depuis le jeu (`CHANGELOG` dans public/index.html, anciennes versions dans public/changelog-old.json). Visible en jeu via le bouton de version.
 
+## v0.99.144 — 2026-12-08
+
+- Nouvelle illustration : Bugal.
+
 ## v0.99.143 — 2026-12-07
 
 - Nouvelles illustrations : Souther, Shin, Belga, Sōjin, Temur et le double de Yuda.
