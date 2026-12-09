@@ -4,6 +4,7 @@ Généré depuis le jeu (`CHANGELOG` dans public/index.html, anciennes versions 
 
 ## v0.99.145 — 2026-12-09
 
+- Nouvelle illustration : Shachi.
 - Shachi borgne : nouvelle illustration pour son dernier combat (« La mort de Shachi »), après le sacrifice de son œil.
 
 ## v0.99.144 — 2026-12-08
