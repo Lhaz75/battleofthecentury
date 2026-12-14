@@ -4,7 +4,7 @@ Généré depuis le jeu (`CHANGELOG` dans public/index.html, anciennes versions 
 
 ## v0.99.147 — 2026-12-14
 
-- Nouvelle illustration : Koryu.
+- Nouvelles illustrations : Koryu et son fils Zeus.
 
 ## v0.99.146 — 2026-12-11
 
