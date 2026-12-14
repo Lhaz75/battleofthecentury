@@ -2,6 +2,10 @@
 
 Généré depuis le jeu (`CHANGELOG` dans public/index.html, anciennes versions dans public/changelog-old.json). Visible en jeu via le bouton de version.
 
+## v0.99.147 — 2026-12-14
+
+- Nouvelle illustration : Koryu.
+
 ## v0.99.146 — 2026-12-11
 
 - Nouvelle illustration : Bunyan.
