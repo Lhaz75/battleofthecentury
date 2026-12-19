@@ -4,7 +4,7 @@ Généré depuis le jeu (`CHANGELOG` dans public/index.html, anciennes versions 
 
 ## v0.99.148 — 2026-12-19
 
-- Nouvelle illustration : Abida.
+- Nouvelles illustrations : Abida et Club.
 
 ## v0.99.147 — 2026-12-14
 
