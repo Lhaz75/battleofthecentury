@@ -4,7 +4,7 @@ Généré depuis le jeu (`CHANGELOG` dans public/index.html, anciennes versions 
 
 ## v0.99.149 — 2026-12-22
 
-- Nouvelle illustration : Mamiya.
+- Nouvelles illustrations : Mamiya et Pyros.
 
 ## v0.99.148 — 2026-12-19
 
