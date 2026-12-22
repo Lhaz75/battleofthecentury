@@ -2,6 +2,10 @@
 
 Généré depuis le jeu (`CHANGELOG` dans public/index.html, anciennes versions dans public/changelog-old.json). Visible en jeu via le bouton de version.
 
+## v0.99.149 — 2026-12-22
+
+- Nouvelle illustration : Mamiya.
+
 ## v0.99.148 — 2026-12-19
 
 - Nouvelles illustrations : Abida, Club et Heart.
