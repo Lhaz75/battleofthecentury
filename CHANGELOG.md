@@ -4,7 +4,7 @@ Généré depuis le jeu (`CHANGELOG` dans public/index.html, anciennes versions 
 
 ## v0.99.150 — 2026-12-27
 
-- Nouvelles illustrations : Gordak, Zeus, Aus, Jackal, Kenshiro (torse nu), Hiruka, Barbaque et Dorman.
+- Nouvelles illustrations : Gordak, Zeus, Aus, Jackal, Kenshiro (torse nu), Hiruka, Barbaque, Dorman et Grinsky.
 - Nouveau soldat de Souther : Kordo.
 - Cadrage automatique des portraits : les pastilles et miniatures montrent toutes le visage à la même taille, et le portrait de combat va du haut de la tête au-dessus des genoux.
 
