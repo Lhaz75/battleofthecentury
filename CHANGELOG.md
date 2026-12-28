@@ -2,6 +2,10 @@
 
 Généré depuis le jeu (`CHANGELOG` dans public/index.html, anciennes versions dans public/changelog-old.json). Visible en jeu via le bouton de version.
 
+## v0.99.151 — 2026-12-28
+
+- Nouvelle illustration : Gallon.
+
 ## v0.99.150 — 2026-12-27
 
 - Nouvelles illustrations : Gordak, Zeus, Aus, Jackal, Kenshiro (torse nu), Hiruka, Barbaque, Dorman et Grinsky.
