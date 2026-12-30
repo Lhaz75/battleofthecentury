@@ -2,6 +2,10 @@
 
 Généré depuis le jeu (`CHANGELOG` dans public/index.html, anciennes versions dans public/changelog-old.json). Visible en jeu via le bouton de version.
 
+## v0.99.152 — 2026-12-30
+
+- Les miniatures et pastilles recadrées ne restent plus bloquées sur l'ancienne version dans le cache de l'appli.
+
 ## v0.99.151 — 2026-12-28
 
 - Nouvelle illustration : Gallon.
